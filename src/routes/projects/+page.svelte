@@ -148,7 +148,7 @@
       </li>
       <li>
         <span class="text-sm dark:text-white"
-          >(this website was made using vue.js, tailwindcss, and hosted on <a
+          >(this website was made using svelte, tailwindcss, and hosted on <a
             target=""
             href="https://github.com/mdean808/mogdan.xyz">github</a
           >)</span
