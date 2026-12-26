@@ -5,12 +5,6 @@
   interface Props {
     text: string;
     /**
-     * Which edge of the bubble is pinned to the trigger. `center` is right for
-     * most cases; use `end` (or `start`) when the trigger sits near a viewport
-     * edge and a centered bubble would overflow it.
-     */
-    align?: 'center' | 'start' | 'end';
-    /**
      * Spacing belongs here rather than on the trigger inside: margins on the
      * child count toward this wrapper's shrink-to-fit width and would push the
      * arrow off the trigger's centre.
@@ -19,15 +13,9 @@
     children: Snippet;
   }
 
-  let { text, align = 'center', class: className = '', children }: Props = $props();
+  let { text, class: className = '', children }: Props = $props();
 
   let visible = $state(false);
-
-  const alignment = {
-    center: 'left-1/2 -translate-x-1/2',
-    start: 'left-0',
-    end: 'right-0'
-  };
 </script>
 
 <!-- The wrapper is a hover/focus shell around an already-interactive trigger,
@@ -46,9 +34,7 @@
     <span
       role="tooltip"
       transition:fade={{ duration: 100 }}
-      class="pointer-events-none absolute bottom-full z-50 mb-2 w-max rounded-md bg-gray-800 px-2 py-1 text-xs whitespace-nowrap text-white transition duration-150 dark:bg-gray-200 dark:text-gray-800 {alignment[
-        align
-      ]}"
+      class="pointer-events-none absolute right-0 bottom-full z-50 mb-2 w-max rounded-md bg-gray-800 px-2 py-1 text-xs whitespace-nowrap text-white transition duration-150 dark:bg-gray-200 dark:text-gray-800"
     >
       {text}
     </span>

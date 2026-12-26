@@ -164,7 +164,7 @@
       © 2020 - {new Date().getFullYear()} Morgan Dean
     </p>
     <div class="w-5/6 text-right lg:w-2/12">
-      <ToolTip text="github/mdean808" align="end" class="mr-2 -ml-2.5">
+      <ToolTip text="github/mdean808" class="mr-2 -ml-2.5">
         <a
           href="https://github.com/mdean808"
           target="_blank"
@@ -184,7 +184,7 @@
         </a>
       </ToolTip>
 
-      <ToolTip text="linkedin/morgan-dean" align="end" class="mr-2">
+      <ToolTip text="linkedin/morgan-dean" class="mr-2">
         <a
           href="https://www.linkedin.com/in/morgan-d-251467168/"
           target="_blank"
@@ -204,7 +204,7 @@
         </a>
       </ToolTip>
 
-      <ToolTip text="spotify/morganatic" align="end" class="mr-2">
+      <ToolTip text="spotify/morganatic" class="mr-2">
         <a
           href="https://open.spotify.com/user/unicorn%7C808?si=81T8kSMAQl-Dg2o77zcWmQ"
           target="_blank"
